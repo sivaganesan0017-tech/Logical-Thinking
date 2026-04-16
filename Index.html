@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>This is NewWrshop its called Bulid workshop </h1>
+
+   <script>
+//Palintrom Check with function
+ function palindrom (pol){
+  let check= pol.split("").reverse().join("")
+  if(check ===pol){
+   console.log("Yes this is palindrom")
+  }
+else{
+   " Not palindrom Word"
+}
+ }
+ palindrom("madam")
+
+//Palintrom Check with for loop
+ let palindromLoop ="Racecar";
+let result =""
+ for(let i=palindromLoop.length-1;i>=0;i--){
+result+=palindromLoop[i]
+ }
+ if(palindromLoop.toLowerCase()===result.toLowerCase()){
+   console.log("yes")
+}else{
+   "No"
+}
+
+ console.log(result)
+
+ //remove duplicate without set
+function duplicateRemove(arr){
+   let result=[]
+   for(let i=0;i<arr.length;i++){
+       let Count =0;
+       for(let j=0;j<arr.length;j++){
+         if(arr[i]===arr[j]){
+            Count++
+         }
+       }
+       
+       if(Count===1){
+ result.push(arr[i])
+       }
+   }
+   return result
+}
+let duplicate =duplicateRemove([1,2,2,3,3,4])
+console.log(duplicate)
+ 
+//Missing Array find 
+function findMissing(arr){
+   let n = arr.length+1
+   for(let i=0;i<=arr.n;i++){
+      if(!arr.includes(i)){
+         return i
+      }
+   }
+}
+console.log(findMissing([1,2,3,5]));
+
+   </script>
+</body>
+</html>

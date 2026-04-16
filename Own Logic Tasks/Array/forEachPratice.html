@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ForEach Projets</title>
+  </head>
+  <body>
+    <h1>ForEach Little Projets</h1>
+
+    <script>
+      //Task 1: Student Grade Calculator
+      const students = [
+        { name: "Raj", marks: [85, 90, 78] },
+        { name: "Priya", marks: [92, 88, 95] },
+        { name: "Kumar", marks: [70, 75, 80] },
+      ];
+
+      // Task:
+      // 1. Calculate average for each student
+      let total = 0;
+      students.forEach((each, index) => {
+        students[index] = each.marks;
+        total += each;
+
+        console.log(total);
+      });
+
+      // 2. Add "grade" property (A: >85, B: 70-85, C: <70)
+      // 3. Find top scorer
+      // 4. Get list of student names who passed (avg > 70)
+    </script>
+  </body>
+</html>

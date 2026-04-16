@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getting User Input </title>
+</head>
+<body>
+    <h2>Getting User Input</h2>
+
+    <label for="">Number :</label>
+    <input type="number" id="Num">
+    <p id="web"></p>
+    <script>
+        let input = Number( prompt("Enter a Number"))
+        let stoare = `stoard the input ${input}`
+
+        console.log(stoare)
+        // let Num = document.getElementById("Num").value= stoare;
+        let para =document.getElementById("web").textContent =`show the Number in Webpage ${stoare}`
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filter in Array</title>
+</head>
+<body>
+    <h1>Array of Filter </h1>
+    <script>
+        let number =[23,67,90,65,42,88];
+        let filter = number.filter(n=>n>50)
+        console.log(filter)
+
+
+        let num =[3,4,5,6];
+        let newnum=[0,1,2,...num,7,8]
+        console.log(newnum)
+
+
+        let students = [
+    { name: "Raj", marks: [80,70,65] },
+    { name: "Priya", marks: 45 },
+    { name: "Anu", marks: 90 }
+];
+// students[0].marks.push(89,76,45,90)
+// console.log(students[0] )
+// students.
+// students[0].marks.pop()
+// console.log(students[0])
+// students[0].pop()
+console.log(students[0].marks)
+students[0].marks.push(65,87,43,90)
+console.log(students[0].marks)
+students[0].marks.pop()
+console.log(students[0].marks)
+
+
+// let response = {
+//   status: true,
+//   data: {
+//     users: [
+//       {
+//         profile: {
+//           name: "Raj",
+//           skills: ["JS", "HTML"]
+//         }
+//       }
+//     ]
+//   }
+// };
+// console.log(response.data.users[0].profile.name)//raj
+// console.log(response.data.users[0].profile.skills[1])//HTML
+// console.log(response.data.users[0].profile.skills)//print Skills array
+// console.log(response.data.users)//users full array print
+// console.log(response.status)//status value print 
+
+
+let response = {
+  status: true,
+  data: {
+    users: [
+      {
+        id: 1,
+        profile: {
+          name: "Raj",
+          age: 22
+        },
+        skills: ["JS", "HTML", "CSS"],
+        marks: [80, 70, 60]
+      },
+      {
+        id: 2,
+        profile: {
+          name: "Priya",
+          age: 24
+        },
+        skills: ["Python"],
+        marks: [90, 95, 88]
+      },
+      {
+        id: 3,
+        profile: {
+          name: "Anu",
+          age: 21
+        },
+        skills: ["JS", "React"],
+        marks: [40, 35, 50]
+      }
+    ]
+  }
+};
+
+
+response.data.users.forEach(n=>{
+console.log(  n.profile.name)//["Raj","Priya","Anu"]
+  
+})
+
+
+let result = response.data.users.filter(s=>
+s.skills.some(r=>r.toLocaleLowerCase()==="js"))
+console.log(result) // js iruka id or name  print pananum 
+
+//Age >22
+// let condition = response.data.users.filter(c=>
+//   c.profile.age>22)
+//    .map(c=>{
+//     return{
+//     Name:c.profile.name,
+//     Age :c.profile.age
+//     }
+//   })
+let condition = response.data.users.filter(r=>r.profile.age>22)
+.map(r=>{
+  return {
+    names:r.profile.name,
+    ages :r.profile.age
+  }
+})
+
+
+
+
+
+console.log(condition,"condition")
+//Total Marks 
+let TotalMark= response.data.users.map(m=>{
+ return {
+ Name :m.profile.name,
+  Marks:m.marks.reduce((a,b)=>a+b,0)
+ }
+ 
+})
+console.log(TotalMark)
+
+
+
+ let object = {
+  name :"siva",
+  age :25,
+  Bike :["R15 v2","White and Blue","2014Model"]
+ }
+
+ let Bikes =object.Bike.map(y=> {
+ return {Mybike: y}
+ })
+ console.log(Bikes ," bike")
+
+
+
+
+ function greet(callback) {
+  console.log("Hello");
+callback()
+  
+}
+
+function sayBye(call) {
+  console.log("Bye");
+  
+}
+ greet(sayBye)
+
+
+let varsi = function siva (x){
+ return x=10
+}
+varsi()
+
+                                                                        
+
+
+
+
+    </script>                      
+
+
+</body>
+</html>

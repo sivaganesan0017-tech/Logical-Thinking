@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Array</title>
+  </head>
+  <body>
+    <h1>Modern Array</h1>
+    <ul id="List"></ul>
+    <script>
+      //syntax of forEach
+      let Birds = ["crow", "Peocock", "duck", "Chicken"];
+      Birds.forEach((name) => console.log(name));
+      Birds.forEach((list) => {
+        document.getElementById("List").innerHTML += "<li>" + list + "</li>";
+      });
+      // update ForEach
+      let Numbers = [20, 50, 43, 56];
+      Numbers.forEach((num, index) => {
+        Numbers[index] = num + 25;
+        console.log(Numbers[index]);
+      });
+
+      // print each color using forEach
+      let colors = ["red", "blue", "green"];
+      colors.forEach((name) => console.log(name));
+
+      //Q2. Print values with index
+      let nums = [5, 10, 15];
+      nums.forEach((num, index) => console.log(`${index} -${num}`));
+      // output: 0-5, 1-10, 2-15
+
+      //Q3. Increase each value by 10 (update same array)
+      let marks = [40, 50, 60];
+      marks.forEach((increase, index) => {
+        marks[index] = increase + 10;
+        console.log(marks[index]);
+      });
+
+      console.log(marks);
+      // update array to [50, 60, 70]
+
+      //Q4. Convert all strings to uppercase
+      let names = ["ram", "sam", "tom"];
+      names.forEach((uppercase, index) => {
+        names[index] = uppercase.toUpperCase();
+      });
+      console.log(names);
+
+      // update array to ["RAM","SAM","TOM"]
+
+      //Q5. Show list in HTML
+      let fruits = ["Apple", "Banana", "Orange"];
+      fruits.forEach((dom) => {
+        document.getElementById("list").innerHTML += `<li>${dom} </li>`;
+        console.log(dom);
+      });
+      // use forEach and show fruits as <li> in ul
+
+      //Q6. Add only even numbers to total
+      let nums1 = [10, 15, 20, 25, 30];
+      total = 0;
+      nums1.forEach((even) => {
+        if (even % 2 == 0) {
+          total += even;
+        }
+      });
+      console.log(total);
+      // total = 60
+
+      //Q7. Find length of each word
+      let words = ["JS", "HTML", "CSS"];
+      words.forEach((WordsCount) => {
+        console.log(WordsCount.toString().length);
+      });
+      // output: [2,4,3] (just print, new array not required)
+    </script>
+  </body>
+</html>

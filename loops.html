@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loops</title>
+</head>
+<body>
+    <h2>Creating Loops</h2>
+    <script>
+        let fruits = ["Apple", "Banana", "Orange"];
+let result = "";
+
+for(let i = 0; i < fruits.length; i++) {
+    result += fruits[i] 
+    if(i<fruits.length-1){
+        result+=","
+    }
+}
+
+console.log(result);
+
+
+
+let sum = 0;
+
+for(let i = 1; i <= 5; i++) {
+    sum += i;
+}
+
+console.log(sum);
+
+
+let name = "hello";
+let rev = "";
+
+for(let i = name.length-1; i >= 0; i--) {
+    rev += name[i];
+}
+
+console.log(rev);
+
+
+let nums = [1,2,3];
+let out = "";
+
+for(let i = 0; i < nums.length; i++){
+    out += nums[i];
+    if(i < nums.length - 1){
+        out += ",";
+    }
+}
+
+console.log(out);
+
+
+    </script>
+</body>
+</html>

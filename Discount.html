@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Discound</title>
+  </head>
+  <body>
+    <h1>Discound</h1>
+
+    <script>
+      // Fing Dicound
+      let price = 1000;
+      let Discound = price * (20 / 100);
+      let finalAmount = price - Discound;
+      console.log(finalAmount);
+      console.log(Discound + " discount ");
+
+      //FInd age
+      let BirthYear = 2001;
+      let CurrentYear = 2026 - BirthYear;
+      console.log(CurrentYear);
+
+      //Minites and data
+      let callRate = 2;
+      let callMinutes = 50;
+      let dataRate = 3;
+      let dataMB = 500;
+      let gstPercent = 18;
+
+      let CallData = callMinutes * callRate + dataMB * dataRate;
+      let Gst = CallData * (gstPercent / 100);
+      let Totalamount = CallData - Gst;
+      console.log(CallData);
+      console.log(Gst);
+      console.log(Totalamount);
+
+      // Studend Total Mark,Average ,Grade
+      let student = {
+        name: "ராஜ்",
+        tamil: 85,
+        english: 78,
+        maths: 92,
+        science: 88,
+        social: 79,
+      };
+
+      // Total Mark
+      let TotalMarks = 0;
+      for (let key in student) {
+        if (key !== "name") {
+          TotalMarks += student[key];
+        }
+      }
+      console.log(TotalMarks);
+
+      // 2. Average marks கண்டுபிடி
+      delete student.name;
+      let Average = TotalMarks / Object.keys(student).length;
+      console.log(Average);
+      // 3. Grade தரவும்:
+      //    A: >=90, B: 75-89, C: 60-74, D: 50-59, F: <50
+      let Grade =
+        Average > 90
+          ? "Grade A "
+          : Average > 80
+            ? "Grade B "
+            : Average > 70
+              ? "Grade C "
+              : Average > 60
+                ? "Grade D "
+                : Average > 50
+                  ? "Grade E "
+                  : "fail";
+
+      console.log(Grade);
+
+      // Problem: கடை stock manage செய்
+      // Input: Products array
+      let products = [
+        { name: "Rice", price: 50, quantity: 10 },
+        { name: "Sugar", price: 40, quantity: 5 },
+        { name: "Oil", price: 180, quantity: 3 },
+        { name: "Salt", price: 20, quantity: 15 },
+      ];
+
+      // Tasks:
+      // 1. ஒவ்வொரு product-ன் total value கண்டுபிடி (price × quantity)
+      let TotalProducts = 0;
+      for (let Total of products) {
+        console.log(
+          `ProductName ${Total.name} = ${Total.price * Total.quantity}`,
+        );
+      }
+      // 2. மொத்த store value கண்டுபிடி
+      let TotalValue = 0;
+      for (let i = 0; i < products.length; i++) {
+        TotalValue += products[i].price * products[i].quantity;
+      }
+      console.log(TotalValue);
+      // 3. Highest value உள்ள product பெயர் கண்டுபிடி
+      let HighestValues = 0;
+      let HighestName = "";
+      for (let i = 0; i < products.length; i++) {
+        let Highest = products[i].price * products[i].quantity;
+        if (Highest > HighestValues) {
+          HighestValues = Highest;
+          HighestName = products[i].name;
+        }
+      }
+      console.log(`Product Nme = ${HighestName} Price ${HighestValues}`);
+
+      // 4. Quantity < 5 உள்ள products list செய்
+      let lessthne = 0;
+      for (let i = 0; i < products.length; i++) {
+        if (products[i].quantity > 5) {
+          console.log(
+            `Product Name = ${products[i].name} = ${products[i].quantity}`,
+          );
+          lessthne++;
+        }
+      }
+    </script>
+  </body>
+</html>

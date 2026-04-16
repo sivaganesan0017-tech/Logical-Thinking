@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Map</title>
+</head>
+<body>
+    <h1>aray map pratice</h1>
+    <script>
+        let num =[2,4,6,7,9]
+        let map =num.map(n=>n*2)
+        console.log("num : "+num )
+        console.log("map :"+map)
+
+//Practice 2: Convert to uppercase
+        let names = ["Raj", "Kumar", "priya"];
+        let uppercase = names.map(u=>u.toUpperCase())
+        console.log("UpperCase : " +uppercase)
+
+        //Practice 3: Add 5 marks to each student
+        let marks = [60, 70, 80];
+let add = marks.map(x=>x+5)
+console.log(add)
+
+//Practice 4: Extract property from object array
+let students = [
+  { name: "Raj", marks: 80 },
+  { name: "Priya", marks: 90 }
+];
+let name =students.map(e=>e.name)
+console.log(name)
+
+//Practice 5: Add new property (PASS / FAIL)
+let student= [
+  { name: "Raj", marks: 65 },
+  { name: "Priya", marks: 85 }
+];
+
+let result = student.map(s=>({name :s.name,marks:s.marks,results :s.marks>70?"pass":"Fails"}))
+console.log(result)
+
+let average = [
+  { name: "Raj", marks: [80, 90, 70] },
+  { name: "Priya", marks: [85, 95, 88] }
+];
+
+average.forEach(mark => {
+  let total = 0;
+
+  mark.marks.forEach(result => {
+    total += result;
+  });
+  
+  let aver = total / mark.marks.length;
+  console.log(mark.name + " average = " + aver);
+});
+
+
+
+
+
+    </script>
+</body>
+</html>

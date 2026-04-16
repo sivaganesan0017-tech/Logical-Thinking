@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electrity Bill</title>
+</head>
+<body>
+    <h1>Electricty Units Bill Count</h1>
+
+    <script>
+        // Problem: மின்சார பில் கணக்கிடு
+// Units consumed: 250
+// Rate: ₹8/unit (first 100), ₹10/unit (101-200), ₹12/unit (201+)
+// Output: Total bill amount
+
+let units = 250;
+BillAmount =0;
+if(units<= 100){
+   BillAmount= (units*100)
+}else if(units<=200){
+    BillAmount=(100*8)+((units-100)*10)
+}else{
+    BillAmount=(100*8)+(100*10)+((units-200)*12)
+}
+console.log(BillAmount)
+// Your code here:
+    </script>
+</body>
+</html>

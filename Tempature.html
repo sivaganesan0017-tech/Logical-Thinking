@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Hii</h2>
+
+    <script>
+        let celsius = 30;
+let fahrenheit = 0;
+
+function convertTemp(temp) {
+    fahrenheit = temp * 9 / 5 + 32;
+}
+
+convertTemp(4);
+
+console.log("Celsius:", celsius);
+console.log("Fahrenheit:", fahrenheit);
+
+
+// Calculate Simple Interest using loop
+// P = 10000, R = 5%, T = 3 years
+// Formula: SI = (P × R × T) / 100
+
+let principal = 10000;
+let rate = 5;
+let time = 3;
+
+let interest = 0;
+
+for(let i = 1; i < time; i++) {
+    interest += (principal * rate) / 100;
+}
+
+console.log("Simple Interest:", interest);
+
+    </script>
+</body>
+</html>

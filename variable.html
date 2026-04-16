@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Variables</title>
+  </head>
+  <body>
+    <h1>Checking for Variable</h1>
+    <script>
+ //CODE 1: Swap without temp (logic test)
+      let x = 7;
+      let y = 3;
+
+      x = x + y;
+      y = x - y;
+      x = x - y;
+
+      console.log(`x = ${x}, y = ${y}`);
+
+ //CODE 2: Count even numbers (loop + logic)
+      let arr =[10,15,20,25,30];
+      let count =0;
+    //   for (i=0;i<arr.length;i++){
+    //     if (arr[i] % 2==0){
+    //         count++;
+    //     }
+    // }
+
+      console.log(count)
+
+      let str = "sivaganesan";
+let result = "";
+for (let i = 0; i < str.length; i++) {
+  result =  str[i]+result ;
+}
+console.log(result)
+
+
+let name ="javascript";
+let reverse ="";
+for(let j=name.length-1;j>=0;j--){
+  reverse += name[j]
+}
+console.log(reverse)
+
+//1. Number Addition Practice
+let a = 10;
+let b = 5;
+// Using +
+let result1 = a + b;
+console.log("a + b =", result1); // ?
+// Using +=
+a += b;
+console.log("After a += b, a =", a); // ?
+console.log("Now b =", b); // ?
+
+//
+// Method 1: Using +=
+let namee = "siva";
+let reversed1 = "";
+for(let i = namee.length-1; i >= 0; i--) {
+    reversed1 += namee[i];
+}
+console.log("Method 1:", reversed1); // ?
+
+// Method 2: Using +
+let reversed2 = "";
+for(let i = namee.length-1; i >= 0; i--) {
+    reversed2 = namee[i] + reversed2;
+}
+console.log("Method 2:", reversed2); // ?
+
+let pattern = "";
+for(let i = 1; i <= 4; i++) {
+    pattern += [i]+" ";
+    console.log(pattern);
+}
+
+let series = "";
+for(let i = 1; i <= 5; i++) {
+    series += i;
+    if(i <=5 ) {
+        series += " Hello = ";
+    }
+}
+console.log(series); // ?
+
+let cart = [100, 200, 150, 300];
+let total = 0;
+
+// Calculate total using +=
+for(let i = 0; i < cart.length; i++) {
+    // Your code here
+}
+
+console.log("Total bill: ₹" + total); // ?
+
+let marks = [89, 99, 78, 97, 88];
+let summary = "Marks: ";
+
+for(let i = marks.length-1;i>=0; i--) {
+    summary += marks[i];
+    if(i < marks.length *10 ) {
+        summary += ", ";
+    }
+}
+
+console.log(summary); // ?
+
+
+let password = "secret123";
+let masked = "";
+
+for(let i = 0; i < password.length; i++) {
+    masked += " ";
+}
+
+console.log("Password:", password.length); // secret123
+console.log("Masked:", masked.length); // ?
+
+let count1 = 0;
+for(let i = 1; i <= 6; i++) {
+  count1+= i 
+  // ERROR! What's wrong?
+}
+console.log(count1+" sures"); // Not working correctly
+
+let output = "Numbers: ";
+let num = 1;
+
+while(num <= 3) {
+    output += num + " ";  // Fix this line
+    num++;
+}
+console.log(output); // Should be "Numbers: 1 2 3 "
+
+// Complete to get this output: "1-2-3-4-5"
+let numbers = "";
+for(let i = 1; i <= 5; i++) {
+    // Write code here using +=
+    numbers += i
+    if(i<5){
+    numbers += "-" 
+}}
+console.log(numbers );
+
+
+//16. Multiplication Table
+function tableMultiplcation (n){
+
+for(let i=1;i<=10;i++){
+ console.log(n*i)
+}
+}
+console.log(tableMultiplcation(5))
+
+//18. CSV Formatter
+let data = ["Apple", "Banana", "Orange", "Mango"];
+let csv = "";
+for(let i =0;i<data.length;i++){
+  csv += data[i];
+  if(i<data.length-1){
+    csv+=","
+  }
+}
+console.log(csv +"csv");
+
+//17. Pattern Generator
+let patten ="";
+for(i=0;i<=5;i++){
+  for(j=1;j<=i;j++){
+patten+=i 
+  }
+  patten+=i +"\n"
+}
+console.log(patten)
+    </script>
+  </body>
+</html>

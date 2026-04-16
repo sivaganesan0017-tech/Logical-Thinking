@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OddEven</title>
+</head>
+<body>
+    <h2>OddEven</h2>
+    <div id="Result"></div>
+    <script>
+        //Checking Number Odd or Even
+        // let UserNum = prompt("Enter a Number");
+        // function OddEven(num){
+        //     if(num %2===0){
+        //         return `Even ${num}`
+        //     }
+        //     else return `Odd ${num}`
+        // }
+        // UserNum=Number(UserNum)
+        // console.log(OddEven(UserNum))
+        // document.getElementById("Result").innerHTML=OddEven(UserNum)
+
+
+        //REverse string 
+        let input =prompt("enter a name")
+        let res ="";
+        function resuu(str){
+          for (let i=str.length-1;i>=0;i--){
+            res+=str[i]
+          }
+return res
+        }
+console.log(resuu(input))
+document.getElementById("Result").innerHtml=resuu(input)
+
+
+    </script>
+</body>
+</html> 

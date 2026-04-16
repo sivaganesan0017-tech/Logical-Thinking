@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Own Logical Things</title>
+</head>
+<body>
+    <h2>OwnCode Logical Thinking</h2>
+<!--Method 1: Function --> 
+    <div>
+<div id="result"></div>
+<button type="button" onclick="Gst(6,4)">Submit</button> <br> <br>
+    </div>
+<!--Method 2: addEventListener -->
+<button id="button">EventListener</button>
+<div id="Output"></div>
+
+<script>
+//Function using Calculate Gst BIll
+function Gst(callMinutes, dataMB) {
+  let callRate = Number(prompt("Enter Call rate"));
+  let dataRate = Number(prompt("Enter Data rate"));
+  let gstPercent = 18;
+
+  let callcount = callRate * callMinutes;
+  let countData = dataRate * dataMB;
+  let CallData = callcount + countData;
+  let GstInclude = CallData * gstPercent / 100;
+  let TotalBill =CallData+ GstInclude;
+  let decimal = Math.floor(TotalBill*100)/100;
+  let dom = document.getElementById("result");
+  dom.innerHTML += "Total Bill = "+ decimal +"<br>";
+  dom.style.color = "red";
+  
+  console.log(decimal)                                                                      
+}
+
+
+// addEventListener use paniruka
+ let button =document.getElementById("button")
+ let dom =document .getElementById("Output")
+
+button. addEventListener("click",function(){
+let callMinutes =Number( prompt("Enter a Calling Time : "));
+let callRates=Number(prompt("Enter call Rate"));
+let dataRate=Number(prompt("Enter the DataRate "))
+let dataUse= Number(prompt("Enter a Using Data :"));
+let gstPercent = 18;
+
+CallData =(callRates*callMinutes)+(dataRate*dataUse)
+GstAmount=(CallData*gstPercent)/100
+TotalBills=Math.floor(CallData+GstAmount*100)/100
+console.log(TotalBills)
+
+dom.innerHTML=TotalBills
+dom.style.color="green"
+
+})
+
+</script>
+
+</body>
+</html>

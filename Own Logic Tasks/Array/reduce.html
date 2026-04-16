@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reduecs </title>
+</head>
+<body>
+    <h1> This is Modern array</h1>
+    <script>
+let response = {
+  status: true,
+  data: {
+    users: [
+      {
+        id: 1,
+        profile: {
+          name: "Raj",
+          age: 22
+        },
+        skills: ["JS", "HTML", "CSS"],
+        marks: [80, 70, 60]
+      },
+      {
+        id: 2,
+        profile: {
+          name: "Priya",
+          age: 24
+        },
+        skills: ["Python"],
+        marks: [90, 95, 88]
+      },
+      {
+        id: 3,
+        profile: {
+          name: "Anu",
+          age: 21
+        },
+        skills: ["JS", "React"],
+        marks: [40, 35, 50]
+      }
+    ]
+  }
+};
+
+console.log("Object Length = " +Object.keys(response).length);
+console.log( "Object Property Name = "+Object.keys(response))
+console.log("Objct 1 property Value = "+ response.status)
+console.log(`object 2 property = ${JSON.stringify(response.data)}`)
+console.log(`2Property .length ${JSON.stringify(response.data.users.length)}`)
+console.log(`2Property PNames = ${JSON.stringify(Object.keys(response.data.users[0]))}`)
+response.data.users.forEach(d=>console.log(Object.keys(d)))
+console.log(`showing id ${JSON.stringify(Object.keys(response.data.users[0].id))}`)
+console.log(`2 Property ALLValue =${JSON.stringify(response.data.users[0].id)}`)
+        // DATA
+// const users = response.data.users;
+
+/* Q1. All users names print pannu */
+response.data.users.forEach(u => console.log(u.profile.name));
+
+/* Q2. Age > 22 iruka users find pannu */
+let age =response.data.users.filter(a=>{return  a.profile.age>22})
+console.log(age)
+/* Q3. JS skill iruka users find pannu */
+let skill=response.data.users.filter(s=>{
+  return s.skills.some(l=>l.toLowerCase()===("js"))
+})
+console.log(skill)
+console.log(Object.keys(response).length);
+console.log(Object.keys(response))
+
+/* Q4. JS skill iruka users names mattum print pannu */
+let name =response.data.users.filter(n=>n.skills.includes("JS"))
+console.log("name : "+name)
+/* Q5. Total users count enna? */
+
+
+/* Q6. Each user total marks calculate pannu */
+
+/* Q7. Name + total marks object create pannu */
+
+/* Q8. All users oda grand total marks find pannu */
+users.reduce((sum,u)=>sum + u.marks.reduce((a,b)=>a+b,0),0);
+
+/* Q9. Average age of users calculate pannu */
+users.reduce((s,u)=>s+u.profile.age,0) / users.length;
+
+/* Q10. Python skill yaarukachum iruka nu check pannu */
+users.some(u => u.skills.includes("Python"));
+
+/* Q11. Ella users age >=21 nu check pannu */
+users.every(u => u.profile.age >= 21);
+
+/* Q12. Highest total marks edutha student find pannu */
+users.map(u=>({
+  name:u.profile.name,
+  total:u.marks.reduce((a,b)=>a+b,0)
+})).reduce((m,u)=>u.total>m.total?u:m);
+
+/* Q13. Age < 23 users remove pannu */
+users.filter(u => u.profile.age >= 23);
+
+/* Q14. HTML skill iruka users (case insensitive) */
+users.filter(u =>
+  u.skills.some(s => s.toLowerCase()==="html")
+);
+
+/* Q15. Total marks base panni Pass / Fail add pannu */
+users.map(u => {
+  let total = u.marks.reduce((a,b)=>a+b,0);
+  return { ...u, result: total > 150 ? "Pass" : "Fail" };
+});
+
+    </script>
+</body>
+</html>

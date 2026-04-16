@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h1> S Mark& average& grade</h1>
+     <script>
+        // Getting Five Subject Marks 
+       let mark=  prompt("Enter your Marks (Tamil,English,Maths,Science,Social) ")
+let Marks =mark.split(",").map(Number)
+
+// Calculate the Total Marks
+let TotalMarks=0
+ for(let i=0;i<Marks.length;i++){
+TotalMarks+=Marks[i]
+ }
+ console.log("Total : "+TotalMarks )
+
+ // Averge the Marks
+ let Average = TotalMarks/Marks.length
+console.log( "Average : " + Average)
+
+//Grade 
+let Grade= Average
+if(Grade>=90){
+    console.log("Grade : A")
+}else if(Grade>=80){
+    console.log("Grade : B")
+}else if(Grade>=70){
+    console.log("Grade : C")
+}else if(Grade>=60){
+    console.log("Grade : D")
+}else if (Grade>=50){
+console.log("Grade : E")
+}
+else{
+    "Better Luck Next Time"
+}
+console.log(Grade +" ")
+</script>
+</body>
+</html>

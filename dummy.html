@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOm curcle</title>
+  </head>
+  <body>
+    <h2>Attendance Counter</h2>
+
+    <p>Present Count: <span id="present">0</span></p>
+    <p>Absent Count: <span id="absent">0</span></p>
+    <span id="result"></span>
+    <button onclick="markPresent()">Present</button>
+    <button onclick="markAbsent()">Absent</button>
+    <button onclick="resetCount()">Reset</button>
+
+    <script>
+    //   let present = 0;
+    //   let absent = 0;
+
+    //   function markPresent() {
+    //     if (present >= 10) {
+    //       alert("Students Present Maximum = 10");
+    //       return;
+    //     }
+    //     present++;
+    //     document.getElementById("present").innerHTML = present;
+    //     updateResult();
+    //   }
+
+    //   function markAbsent() {
+    //     if (absent >= 10) {
+    //       alert("Students Absent Maximum = 10");
+    //       return;
+    //     }
+    //     absent++;
+    //     document.getElementById("absent").innerHTML = absent;
+    //     updateResult();
+    //   }
+
+    //   function resetCount() {
+    //     present = 0;
+    //     absent = 0;
+    //     document.getElementById("present").innerHTML = present;
+    //     document.getElementById("absent").innerHTML = absent;
+    //     document.getElementById("result").innerHTML = "";
+    //   }
+
+    //   function updateResult() {
+    //     let total = present + absent;
+    //     let result = document.getElementById("result");
+    //     result.innerHTML = "Total Counts : " + total;
+    //     result.style.color = "green";
+    //   }
+
+      // let absent = 0;
+
+      // function markPresent(){
+      //     if(present >= 10){
+      //         alert("Students Present Maximum = 10");
+      //         return;
+      //     }
+      //     present++;
+      //     document.getElementById("present").innerHTML = present;
+      //     updateResult();
+      // }
+
+      // function markAbsent(){
+      //     if(absent >= 10){
+      //         alert("Students Absent Maximum = 10");
+      //         return;
+      //     }
+      //     absent++;
+      //     document.getElementById("absent").innerHTML = absent;
+      //     updateResult();
+      // }
+
+      // function resetCount(){
+      //     present = 0;
+      //     absent = 0;
+      //     document.getElementById("present").innerHTML = present;
+      //     document.getElementById("absent").innerHTML = absent;
+      //     document.getElementById("result").innerHTML = "";
+      // }
+
+      // function updateResult(){
+      //     let total = present + absent;
+      //     let result = document.getElementById("result");
+      //     result.innerHTML = "Total Counts : " + total;
+      //     result.style.color = "green";
+      // }
+    
+//     let response = {
+//   data: {
+//     users: [
+//       {
+//         profile: { name: "Raj" },
+//         skills: ["JS", "HTML","CSS"]
+//       },
+//       {
+//         profile: { name: "Anu" },
+//         skills: ["React","JS"]
+//       }
+//     ]
+//   }
+// };
+// //forEach Skills print 
+// response.data.users.forEach(skill=>{
+//     console.log(skill.skills[0].includes("JS"))
+// //map
+// let map =response.data.users.map(s=>s.profile.name)
+// console.log(map)
+
+// //filter 
+// let filter = response.data.users.filter(s=>s.skills.includes("JS"))
+// console.log(filter)
+// })
+
+//Active =true return pannu 
+let users = [
+  { id: 1, name: "Raj", active: true },
+  { id: 2, name: "Priya", active: false },
+  { id: 3, name: "Anu", active: true }
+];
+let Active=users.filter(a=>a.active===true)
+console.log(Active)
+
+//👉 salary > 25000
+let employees = [
+  { name: "Raj", salary: 20000 },
+  { name: "Priya", salary: 45000 },
+  { name: "Anu", salary: 30000 }
+];
+let salary =employees.filter(s=>s.salary>25000);
+console.log(salary)
+
+// Filter js skills 
+let developers = [
+  { name: "Raj", skills: ["JS", "HTML"] },
+  { name: "Priya", skills: ["Python","html"] },
+  { name: "Anu", skills: ["React", "JS"] }
+];
+let language = developers.filter(l=>l.skills.includes("JS"));
+console.log(language)
+   
+let  subject = developers.filter (s=>s.skills.some(r=>r.toLocaleLowerCase()==="html"))
+console.log(subject)
+
+//averagr >40
+let students = [
+  { name: "Raj", marks: [35, 40, 45] },
+  { name: "Priya", marks: [80, 75, 90] },
+  { name: "Anu", marks: [30, 25, 20] }
+];
+
+let totalMark = students.reduce((s,n)=>{
+    return s+n.marks.reduce((y,z)=>y+z,0)
+},0
+)
+console.log(totalMark)
+
+    </script>
+  </body>
+</html>
